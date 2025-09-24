@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sweet Slice Bakery</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <header>
+    <h1>Sweet Slice Bakery</h1>
+    <p>Freshly Baked Happiness 🍰</p>
+  </header>
+
+  <section class="menu">
+    <h2>Our Specials</h2>
+    <div class="cards">
+      <div class="card">
+        <img src="https://tse4.mm.bing.net/th/id/OIP.DG6gNmWbv7QUYyxP45l5IAHaH-?pid=Api&P=0&h=220" alt="Cake">
+        <h3>Chocolate Fudge Cake</h3>
+        <p>Rich and gooey chocolate goodness.</p>
+      </div>
+      <div class="card">
+        <img src="https://tse2.mm.bing.net/th/id/OIP.to9YbSesRQNqBLBIe3QfvQHaEJ?pid=Api&P=0&h=220" alt="Pastry">
+        <h3>Strawberry Pastry</h3>
+        <p>Sweet, fluffy and filled with joy.</p>
+      </div>
+      <div class="card">
+        <img src="https://tse4.mm.bing.net/th/id/OIP.DsOzuR1Z_kpdD6CEq8v47AHaHa?pid=Api&P=0&h=220" alt="Cookies">
+        <h3>Choco Chip Cookies</h3>
+        <p>Crispy outside, gooey inside.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="order">
+    <h2>Place Your Order</h2>
+    <form onsubmit="submitOrder(event)">
+      <input type="text" id="name" placeholder="Your Name" required>
+      <input type="text" id="address" placeholder="Your address" required>
+      <input type="text" id="item" placeholder="Your Order (e.g. Chocolate Cake)" required>
+      <textarea id="note" rows="4" placeholder="Any message or special request..."></textarea>
+      <button type="submit" >Send Order</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Sweet Slice Bakery | Follow us @sweetslice</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
